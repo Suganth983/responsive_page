@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Violet Indigo Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(135deg, indigo, violet);
+      color: #fff;
+    }
+
+    header {
+      padding: 1.2rem 2rem;
+      background: rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin-left: 1.2rem;
+      text-decoration: none;
+      color: #f0eaff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe26f;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #f8f6ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(6px);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.3rem;
+      }
+      nav a {
+        margin-left: 0.8rem;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Violet Indigo UI</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Beautiful Design</h2>
+      <p>Experience a stunning violet-indigo gradient with modern glassmorphism effects and smooth responsiveness.</p>
+    </div>
+
+    <div class="card">
+      <h2>Responsive Layout</h2>
+      <p>This page automatically adapts to any screen size, from large desktops to compact mobile devices.</p>
+    </div>
+
+    <div class="card">
+      <h2>Extraordinary UX</h2>
+      <p>Hover animations, soft shadows, and sticky navigation ensure delightful interactions for users.</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Violet Indigo Design. All Rights Reserved.
+  </footer>
+</body>
+</html>
